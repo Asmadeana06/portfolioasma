@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asmadeana Ayuni binti Anuar | Student Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Asmadeana Ayuni binti Anuar<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#transcripts">Transcripts</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PDF Viewer Modal -->
+    <div id="pdfModal" class="pdf-modal">
+        <div class="pdf-modal-content">
+            <div class="pdf-modal-header">
+                <h3 id="pdfModalTitle">View Document</h3>
+                <button class="pdf-modal-close">&times;</button>
+            </div>
+            <div class="pdf-modal-body">
+                <div class="pdf-loading">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <p>Loading PDF document...</p>
+                </div>
+                <iframe id="pdfViewer" src="" frameborder="0"></iframe>
+                <div class="pdf-actions">
+                    <a id="pdfDownload" class="btn btn-primary" download>
+                        <i class="fas fa-download"></i> Download PDF
+                    </a>
+                    <button class="btn btn-secondary pdf-print">
+                        <i class="fas fa-print"></i> Print
+                    </button>
+                    <button class="btn btn-outline pdf-close-btn">
+                        <i class="fas fa-times"></i> Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Hello, I'm <span class="highlight">Asmadeana Ayuni binti Anuar</span></h1>
+                <h2>Diploma Student in Computer Technology at Kolej Vokasional Sungai Petani 1</h2>
+                <p>Passionate Computer Technology student with strong web development skills and proven leadership as Student Council President. Currently focused on developing AI solutions to solve real problems in educational institutions.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Project</a>
+                    <a href="#transcripts" class="btn btn-secondary">View My Transcripts</a>
+                </div>
+                <div class="social-links">
+                    <a href="mailto:asmadeanaayuni@icloud.com" title="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+60177004287" title="Phone"><i class="fas fa-phone"></i></a>
+                    <a href="https://www.linkedin.com/in/asmadeana-ayuni-binti-anuar-3335a5399" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/profile.PNG" alt="Asmadeana Ayuni Profile Photo" class="profile-photo">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Dedicated Computer Technology student from Kolej Vokasional Sungai Petani 1 with expertise in web development and proven leadership capabilities as President of the Student Representative Council.</p>
+                    <p>Experienced in event management, teamwork, and innovative problem-solving. Currently developing my final year project - an AI chatbot to enhance information accessibility for students and staff at my college.</p>
+                    
+                    <div class="education">
+                        <h3>Education</h3>
+                        <div class="edu-item">
+                            <h4>Diploma in Computer Technology</h4>
+                            <p class="institution">Kolej Vokasional Sungai Petani 1</p>
+                            <p class="date">July 2024 - Present | CGPA: 3.98 | Dean's List Every Semester</p>
+                        </div>
+                        <div class="edu-item">
+                            <h4>Sijil Vokasional Malaysia (SVM) - Database System Technology and Web Applications</h4>
+                            <p class="institution">Kolej Vokasional Sungai Petani 1</p>
+                            <p class="date">March 2022 - May 2024 | CGPA: 3.85 | Dean's List (3 out of 4 semesters)</p>
+                        </div>
+                        <div class="edu-item">
+                            <h4>Malaysian Skills Certificate Level 3</h4>
+                            <p class="institution">Application Development</p>
+                            <p class="date">March 2022 - June 2024</p>
+                        </div>
+                    </div>
+                    
+                    <div class="leadership">
+                        <h3>Leadership Experience</h3>
+                        <div class="leadership-item">
+                            <h4>President of Student Representative Council</h4>
+                            <p class="institution">Kolej Vokasional Sungai Petani 1</p>
+                            <p class="date">April 2025 - Present</p>
+                            <p>Leading student council activities, organizing campus events, coordinating student programmes, and representing student voices to college administration.</p>
+                        </div>
+                        <div class="leadership-item">
+                            <h4>Exco Women's Affairs, Student Representative Council</h4>
+                            <p class="institution">Kolej Vokasional Sungai Petani 1</p>
+                            <p class="date">2023 - 2024</p>
+                            <p>Managed women's welfare programmes, organized gender-sensitive events, and advocated for female student needs within the campus community.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>3.98</h3>
+                        <p>Current CGPA</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>1</h3>
+                        <p>Project Ongoing</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>7</h3>
+                        <p>Total Awards</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Every semester</h3>
+                        <p>Dean's List</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Project - KVSP1 Edu Assistant</h2>
+            <p class="section-subtitle">AI-powered chatbot system for Kolej Vokasional Sungai Petani 1</p>
+            
+            <div class="project-grid">
+                <div class="project-card featured">
+                    <div class="project-image">
+                        <div class="project-badge">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="featured-label">Final Year Project</div>
+                        <div class="project-tagline">"Smart Assistant for College Information"</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>KVSP1 Edu Assistant (KVSP1GPT)</h3>
+                        
+                        <div class="project-overview">
+                            <h4>Project Overview</h4>
+                            <p><strong>Target Users:</strong> Students, Lecturers, and Administrative Staff of KVSP1</p>
+                            <p><strong>Main Objective:</strong> To create an AI-powered virtual assistant that provides instant access to college information through natural language conversation in Malay.</p>
+                        </div>
+                        
+                        <div class="problem-solution">
+                            <div class="problem">
+                                <h4><i class="fas fa-exclamation-triangle"></i> Problem Statement</h4>
+                                <p>Students at Kolej Vokasional Sungai Petani 1 face difficulties accessing timely information about academic schedules, events, announcements, and administrative procedures. Traditional methods like notice boards and manual inquiries are inefficient and lead to information gaps.</p>
+                            </div>
+                            <div class="solution">
+                                <h4><i class="fas fa-lightbulb"></i> Proposed Solution</h4>
+                                <p>Developing an AI chatbot system that allows users to ask questions in natural language (primarily Malay) and receive instant, accurate responses about college-related information.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="tech-tags">
+                            <span>Artificial Intelligence</span>
+                            <span>Natural Language Processing</span>
+                            <span>PHP & MySQL</span>
+                            <span>JavaScript</span>
+                            <span>Dialogflow API</span>
+                            <span>Responsive Web Design</span>
+                        </div>
+                        
+                        <div class="project-features">
+                            <h4>Key Features Implemented:</h4>
+                            <ul>
+                                <li><strong>Multi-User Authentication:</strong> Secure login for admin and basic access for students</li>
+                                <li><strong>Malay Language Support:</strong> Primary language interface with natural conversation flow</li>
+                                <li><strong>Academic Information:</strong> Real-time access to schedules, calendars, and announcements</li>
+                                <li><strong>Document Management:</strong> Upload and retrieval of PDFs, images, and resources</li>
+                                <li><strong>24/7 Availability:</strong> Round-the-clock information access</li>
+                                <li><strong>Mobile Responsive:</strong> Works seamlessly on all devices</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-status">
+                            <span class="status in-progress"><i class="fas fa-spinner"></i> Currently in Development Phase</span>
+                            <span class="date">Expected Full Deployment: January 2026</span>
+                            <span class="progress">Progress: 85% Complete</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="project-note">
+                <i class="fas fa-info-circle"></i>
+                <p><strong>Note:</strong> This project addresses real needs identified through student surveys at KVSP1. The system is designed to reduce administrative workload and improve information accessibility for all college community members.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Gallery Section dengan gambar sebenar -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="gallery-header">
+                <div class="logo-section">
+                    <img src="assets/logo.png" alt="KVSP1 Logo" class="kvsp1-logo">
+                    <div class="logo-text">
+                        <h4>Kolej Vokasional</h4>
+                        <h3>Sungai Petani 1</h3>
+                    </div>
+                </div>
+                <div class="gallery-header-text">
+                    <h2 class="section-title">KVSP1 Edu Assistant - Project Gallery</h2>
+                    <p class="section-subtitle">Real screenshots from the AI chatbot system development</p>
+                </div>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- 1. Admin Login Interface -->
+                <div class="gallery-item">
+                    <div class="gallery-img">
+                        <img src="assets/login.PNG" alt="Admin Login Interface" class="project-screenshot">
+                        <div class="screenshot-label">
+                            <span class="label-number">01</span>
+                            <span class="label-text">Login Page</span>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h3>1. Admin Login Interface</h3>
+                        <p>Secure authentication page for college administrators with username and password fields. Features KVSP1 branding and clean, professional design.</p>
+                        <div class="screenshot-features">
+                            <span><i class="fas fa-shield-alt"></i> Secure Authentication</span>
+                            <span><i class="fas fa-user-lock"></i> Role-Based Access</span>
+                            <span><i class="fas fa-mobile-alt"></i> Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 2. Main Chat Interface -->
+                <div class="gallery-item">
+                    <div class="gallery-img">
+                        <img src="assets/menuutama.PNG" alt="Main Chat Interface" class="project-screenshot">
+                        <div class="screenshot-label">
+                            <span class="label-number">02</span>
+                            <span class="label-text">Chat Interface</span>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h3>2. Main Chatbot Interface</h3>
+                        <p>Primary interface for students to interact with the AI assistant in Malay language. Displays welcome message, example questions, and conversation history.</p>
+                        <div class="screenshot-features">
+                            <span><i class="fas fa-language"></i> Malay Language Support</span>
+                            <span><i class="fas fa-comments"></i> Real-time Chat</span>
+                            <span><i class="fas fa-bolt"></i> Quick Responses</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 3. Admin Dashboard -->
+                <div class="gallery-item">
+                    <div class="gallery-img">
+                        <img src="assets/paneladmin.PNG" alt="Admin Dashboard" class="project-screenshot">
+                        <div class="screenshot-label">
+                            <span class="label-number">03</span>
+                            <span class="label-text">Admin Panel</span>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h3>3. Admin Management Panel</h3>
+                        <p>Comprehensive dashboard for administrators to manage content, academic calendar, announcements, and upload documents (PDF/JPG/PNG up to 5MB).</p>
+                        <div class="screenshot-features">
+                            <span><i class="fas fa-calendar-plus"></i> Content Management</span>
+                            <span><i class="fas fa-file-upload"></i> Document Upload</span>
+                            <span><i class="fas fa-chart-bar"></i> System Analytics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- System Workflow Section -->
+            <div class="system-workflow">
+                <h3>System Development Workflow</h3>
+                <div class="workflow-steps">
+                    <div class="workflow-step">
+                        <div class="step-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h4>Requirement Analysis</h4>
+                        <p>Identified student needs through surveys and interviews</p>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-icon">
+                            <i class="fas fa-pencil-ruler"></i>
+                        </div>
+                        <h4>UI/UX Design</h4>
+                        <p>Created wireframes and prototypes for all interfaces</p>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h4>Development</h4>
+                        <p>Built using PHP, MySQL, JavaScript, and Dialogflow API</p>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-icon">
+                            <i class="fas fa-test"></i>
+                        </div>
+                        <h4>Testing & Deployment</h4>
+                        <p>Tested with real users and deployed on college server</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Web Development</h3>
+                    <div class="skill-bar">
+                        <div class="skill-name">HTML</div>
+                        <div class="skill-level">
+                            <div class="level-bar" style="width: 85%"></div>
+                            <span>Intermediate</span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-name">CSS</div>
+                        <div class="skill-level">
+                            <div class="level-bar" style="width: 80%"></div>
+                            <span>Intermediate</span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-name">PHP</div>
+                        <div class="skill-level">
+                            <div class="level-bar" style="width: 75%"></div>
+                            <span>Intermediate</span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-name">JavaScript</div>
+                        <div class="skill-level">
+                            <div class="level-bar" style="width: 65%"></div>
+                            <span>Basic</span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-name">Java</div>
+                        <div class="skill-level">
+                            <div class="level-bar" style="width: 60%"></div>
+                            <span>Basic</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Tools & Software</h3>
+                    <div class="skill-bar">
+                        <div class="skill-name">Microsoft Office</div>
+                        <div class="skill-level">
+                            <div class="level-bar" style="width: 80%"></div>
+                            <span>Intermediate</span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-name">Canva</div>
+                        <div class="skill-level">
+                            <div class="level-bar" style="width: 85%"></div>
+                            <span>Intermediate</span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-name">Video Editing</div>
+                        <div class="skill-level">
+                            <div class="level-bar" style="width: 70%"></div>
+                            <span>Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-comments"></i> Languages</h3>
+                    <div class="skill-bar">
+                        <div class="skill-name">Malay</div>
+                        <div class="skill-level">
+                            <div class="level-bar" style="width: 100%"></div>
+                            <span>Native</span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-name">English</div>
+                        <div class="skill-level">
+                            <div class="level-bar" style="width: 70%"></div>
+                            <span>Basic</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2 class="section-title">Achievements & Awards</h2>
+            <div class="achievement-grid">
+                <div class="achievement-card gold">
+                    <i class="fas fa-trophy"></i>
+                    <h3>1st Place (Gold)</h3>
+                    <p>State KVSkills Malaysia Competition - Web Technology</p>
+                </div>
+                <div class="achievement-card silver">
+                    <i class="fas fa-medal"></i>
+                    <h3>2nd Place (Silver)</h3>
+                    <p>National KVSkills Malaysia Competition - Web Technology</p>
+                </div>
+                <div class="achievement-card gold">
+                    <i class="fas fa-award"></i>
+                    <h3>Gold Medal</h3>
+                    <p>Balik Pulau International Innovation Competition</p>
+                </div>
+                <div class="achievement-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Dean's List</h3>
+                    <p>Every Semester | Current CGPA: 3.98</p>
+                </div>
+                <div class="achievement-card">
+                    <i class="fas fa-star"></i>
+                    <h3>Head of Department Award</h3>
+                    <p>Database System Technology and Web Applications - Sijil Vokasional Malaysia (SVM)</p>
+                </div>
+                <div class="achievement-card">
+                    <i class="fas fa-star"></i>
+                    <h3>Overall Excellent Award</h3>
+                    <p>Database System Technology and Web Applications - Sijil Vokasional Malaysia (SVM)</p>
+                </div>
+                <div class="achievement-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Student Council President</h3>
+                    <p>Kolej Vokasional Sungai Petani 1 (2025 - Present)</p>
+                </div>
+                <div class="achievement-card">
+                    <i class="fas fa-user-friends"></i>
+                    <h3>Exco Women's Affairs</h3>
+                    <p>Student Representative Council (2023 - 2024)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Transcripts Section dengan PDF -->
+    <section id="transcripts" class="transcripts">
+        <div class="container">
+            <h2 class="section-title">Academic Transcripts</h2>
+            <p class="section-subtitle">Official academic records with PDF viewing option</p>
+            
+            <div class="transcript-container">
+                <!-- Sijil Vokasional Malaysia (SVM) -->
+                <div class="transcript-category">
+                    <h3><i class="fas fa-certificate"></i> Sijil Vokasional Malaysia (SVM)</h3>
+                    <p class="transcript-subtitle">Database System Technology and Web Applications | Kolej Vokasional Sungai Petani 1</p>
+                    
+                    <div class="transcript-card">
+                        <div class="transcript-header">
+                            <h4>Semester 4 Results - 2024</h4>
+                            <span class="transcript-date">March 2022 - May 2024</span>
+                        </div>
+                        <div class="transcript-details">
+                            <div class="transcript-grade">
+                                <span class="label">Final CGPA:</span>
+                                <span class="value">3.85</span>
+                            </div>
+                            <div class="transcript-grade">
+                                <span class="label">Overall Grade:</span>
+                                <span class="value">Excellent</span>
+                            </div>
+                            <div class="transcript-grade">
+                                <span class="label">Dean's List:</span>
+                                <span class="value">3 out of 4 Semesters</span>
+                            </div>
+                        </div>
+                        
+                        <div class="semester-grades">
+                            <h5>Key Subjects Performance:</h5>
+                            <div class="grade-item">
+                                <span class="subject">Bahasa Melayu</span>
+                                <span class="grade">A-</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Bahasa Inggeris</span>
+                                <span class="grade">A</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Application Bug Fixing</span>
+                                <span class="grade">A-</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Application Development Supervision</span>
+                                <span class="grade">A-</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Application System Documentation</span>
+                                <span class="grade">A-</span>
+                            </div>
+                        </div>
+                        
+                        <div class="transcript-summary">
+                            <span class="label">PNGK (CGPA):</span>
+                            <span class="value">3.85</span>
+                            <span class="label">PNGA:</span>
+                            <span class="value">3.79</span>
+                            <span class="label">PNGV:</span>
+                            <span class="value">3.89</span>
+                        </div>
+                        
+                        <!-- PDF Viewer Button for SVM -->
+                        <div class="pdf-viewer-section">
+                            <div class="pdf-info">
+                                <i class="fas fa-file-pdf pdf-icon"></i>
+                                <div class="pdf-details">
+                                    <h5>Official Transcript PDF</h5>
+                                    <p>Complete academic record with all subjects and grades</p>
+                                </div>
+                            </div>
+                            <div class="pdf-actions">
+                                <button class="btn btn-pdf-view" 
+                                        data-pdf="documents/TRANSCRIPT SIJIL VOKASIONAL MALAYSIA (2024).pdf"
+                                        data-title="Sijil Vokasional Malaysia (SVM) Transcript">
+                                    <i class="fas fa-eye"></i> View PDF
+                                </button>
+                                <a href="documents/TRANSCRIPT SIJIL VOKASIONAL MALAYSIA (2024).pdf" 
+                                   class="btn btn-pdf-download" 
+                                   download="SVM_Transcript_Asmadeana_Ayuni.pdf">
+                                    <i class="fas fa-download"></i> Download
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Diploma Transcripts -->
+                <div class="transcript-category">
+                    <h3><i class="fas fa-graduation-cap"></i> Diploma in Computer Technology</h3>
+                    <p class="transcript-subtitle">Current CGPA: 3.98 | Dean's List All Semesters</p>
+                    
+                    <!-- Semester 1 -->
+                    <div class="transcript-card">
+                        <div class="transcript-header">
+                            <h4>Semester 1 Results</h4>
+                            <span class="transcript-date">July 2024 - December 2024</span>
+                        </div>
+                        <div class="semester-grades">
+                            <div class="grade-item">
+                                <span class="subject">Computer Organization & Architecture</span>
+                                <span class="grade">A+</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">System Analysis & Design</span>
+                                <span class="grade">A+</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Programming</span>
+                                <span class="grade">A+</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Human Computer Interaction</span>
+                                <span class="grade">A+</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Web Contents Management</span>
+                                <span class="grade">A+</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Mathematics of Computing I</span>
+                                <span class="grade">A+</span>
+                            </div>
+                        </div>
+                        <div class="transcript-summary">
+                            <span class="label">Semester GPA:</span>
+                            <span class="value">4.00</span>
+                            <span class="label">Total Credits:</span>
+                            <span class="value">20</span>
+                            <span class="label">Status:</span>
+                            <span class="value dean">Dean's List</span>
+                        </div>
+                        
+                        <!-- PDF Viewer Button for Semester 1 -->
+                        <div class="pdf-viewer-section">
+                            <div class="pdf-info">
+                                <i class="fas fa-file-pdf pdf-icon"></i>
+                                <div class="pdf-details">
+                                    <h5>Semester 1 Transcript PDF</h5>
+                                    <p>Complete semester 1 academic record</p>
+                                </div>
+                            </div>
+                            <div class="pdf-actions">
+                                <button class="btn btn-pdf-view" 
+                                        data-pdf="documents/TRANSCRIPT SEMESTER 1.pdf"
+                                        data-title="Diploma Semester 1 Transcript">
+                                    <i class="fas fa-eye"></i> View PDF
+                                </button>
+                                <a href="documents/TRANSCRIPT SEMESTER 1.pdf" 
+                                   class="btn btn-pdf-download" 
+                                   download="Diploma_Semester1_Transcript.pdf">
+                                    <i class="fas fa-download"></i> Download
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Semester 2 -->
+                    <div class="transcript-card">
+                        <div class="transcript-header">
+                            <h4>Semester 2 Results</h4>
+                            <span class="transcript-date">January 2025 - June 2025</span>
+                        </div>
+                        <div class="semester-grades">
+                            <div class="grade-item">
+                                <span class="subject">Network & Server Installation</span>
+                                <span class="grade">A+</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Software Engineering</span>
+                                <span class="grade">A+</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Object-Oriented Programming</span>
+                                <span class="grade">A+</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Database</span>
+                                <span class="grade">A+</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Mathematics of Computing II</span>
+                                <span class="grade">A</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Statistics</span>
+                                <span class="grade">A</span>
+                            </div>
+                        </div>
+                        <div class="transcript-summary">
+                            <span class="label">Semester GPA:</span>
+                            <span class="value">3.93</span>
+                            <span class="label">Cumulative GPA:</span>
+                            <span class="value">3.97</span>
+                            <span class="label">Status:</span>
+                            <span class="value dean">Dean's List</span>
+                        </div>
+                        
+                        <!-- PDF Viewer Button for Semester 2 -->
+                        <div class="pdf-viewer-section">
+                            <div class="pdf-info">
+                                <i class="fas fa-file-pdf pdf-icon"></i>
+                                <div class="pdf-details">
+                                    <h5>Semester 2 Transcript PDF</h5>
+                                    <p>Complete semester 2 academic record</p>
+                                </div>
+                            </div>
+                            <div class="pdf-actions">
+                                <button class="btn btn-pdf-view" 
+                                        data-pdf="documents/TRANSCRIPT SEMESTER 2.pdf"
+                                        data-title="Diploma Semester 2 Transcript">
+                                    <i class="fas fa-eye"></i> View PDF
+                                </button>
+                                <a href="documents/TRANSCRIPT SEMESTER 2.pdf" 
+                                   class="btn btn-pdf-download" 
+                                   download="Diploma_Semester2_Transcript.pdf">
+                                    <i class="fas fa-download"></i> Download
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Semester 3 -->
+                    <div class="transcript-card">
+                        <div class="transcript-header">
+                            <h4>Semester 3 Results</h4>
+                            <span class="transcript-date">July 2025 - Present</span>
+                        </div>
+                        <div class="semester-grades">
+                            <div class="grade-item">
+                                <span class="subject">Project Management</span>
+                                <span class="grade">A+</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Final Year Project I</span>
+                                <span class="grade">A+</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Web Development</span>
+                                <span class="grade">A+</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Software Testing</span>
+                                <span class="grade">A+</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">English for Business</span>
+                                <span class="grade">A+</span>
+                            </div>
+                            <div class="grade-item">
+                                <span class="subject">Entrepreneurship</span>
+                                <span class="grade">A+</span>
+                            </div>
+                        </div>
+                        <div class="transcript-summary">
+                            <span class="label">Semester GPA:</span>
+                            <span class="value">4.00</span>
+                            <span class="label">Current CGPA:</span>
+                            <span class="value">3.98</span>
+                            <span class="label">Status:</span>
+                            <span class="value dean">Dean's List</span>
+                        </div>
+                        
+                        <!-- PDF Viewer Button for Semester 3 -->
+                        <div class="pdf-viewer-section">
+                            <div class="pdf-info">
+                                <i class="fas fa-file-pdf pdf-icon"></i>
+                                <div class="pdf-details">
+                                    <h5>Semester 3 Transcript PDF</h5>
+                                    <p>Complete semester 3 academic record</p>
+                                </div>
+                            </div>
+                            <div class="pdf-actions">
+                                <button class="btn btn-pdf-view" 
+                                        data-pdf="documents/TRANSCRIPT SEMESTER 3.pdf"
+                                        data-title="Diploma Semester 3 Transcript">
+                                    <i class="fas fa-eye"></i> View PDF
+                                </button>
+                                <a href="documents/TRANSCRIPT SEMESTER 3.pdf" 
+                                   class="btn btn-pdf-download" 
+                                   download="Diploma_Semester3_Transcript.pdf">
+                                    <i class="fas fa-download"></i> Download
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section dengan PDF Viewer -->
+    <section id="certificates" class="certificates">
+        <div class="container">
+            <h2 class="section-title">Professional Certificates</h2>
+            <p class="section-subtitle">Recognized qualifications with PDF viewing option</p>
+            
+            <div class="certificate-container">
+                <!-- MUET Certificate -->
+                <div class="certificate-card">
+                    <div class="certificate-header">
+                        <i class="fas fa-language certificate-icon"></i>
+                        <div class="certificate-title">
+                            <h3>Malaysian University English Test (MUET)</h3>
+                            <p class="certificate-issuer">Majlis Peperiksaan Malaysia</p>
+                        </div>
+                        <span class="certificate-date">Session 2, 2025</span>
+                    </div>
+                    
+                    <div class="certificate-details">
+                        <div class="muet-band">
+                            <div class="band-score">
+                                <span class="band-label">Band Achieved</span>
+                                <span class="band-value">4.0</span>
+                            </div>
+                            <div class="band-description">
+                                <p>Competent user with partial command of the language</p>
+                            </div>
+                        </div>
+                        
+                        <div class="muet-components">
+                            <h5>Test Components Score:</h5>
+                            <div class="component-grid">
+                                <div class="component-item">
+                                    <span class="component-name">Listening</span>
+                                    <span class="component-score">57/90</span>
+                                </div>
+                                <div class="component-item">
+                                    <span class="component-name">Speaking</span>
+                                    <span class="component-score">39/90</span>
+                                </div>
+                                <div class="component-item">
+                                    <span class="component-name">Reading</span>
+                                    <span class="component-score">65/90</span>
+                                </div>
+                                <div class="component-item">
+                                    <span class="component-name">Writing</span>
+                                    <span class="component-score">58/90</span>
+                                </div>
+                            </div>
+                            <div class="total-score">
+                                <span>Aggregated Score:</span>
+                                <strong>219/360</strong>
+                            </div>
+                        </div>
+                        
+                        <!-- PDF Viewer Button for MUET -->
+                        <div class="pdf-viewer-section">
+                            <div class="pdf-info">
+                                <i class="fas fa-file-pdf pdf-icon"></i>
+                                <div class="pdf-details">
+                                    <h5>MUET Result Slip PDF</h5>
+                                    <p>Official MUET result slip from MPM</p>
+                                </div>
+                            </div>
+                            <div class="pdf-actions">
+                                <button class="btn btn-pdf-view" 
+                                        data-pdf="documents/MUET_RESULTSLIP.pdf"
+                                        data-title="MUET Result Slip - Band 4.0">
+                                    <i class="fas fa-eye"></i> View PDF
+                                </button>
+                                <a href="documents/MUET_RESULTSLIP.pdf" 
+                                   class="btn btn-pdf-download" 
+                                   download="MUET_Result_Band4_Asmadeana_Ayuni.pdf">
+                                    <i class="fas fa-download"></i> Download
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="certificate-footer">
+                            <span class="certificate-id">Index Number: MK1504/3017</span>
+                            <span class="certificate-status">Valid until: Unlimited</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- SKM Level 3 Certificate -->
+                <div class="certificate-card">
+                    <div class="certificate-header">
+                        <i class="fas fa-certificate certificate-icon"></i>
+                        <div class="certificate-title">
+                            <h3>Sijil Kemahiran Malaysia (SKM) Level 3</h3>
+                            <p class="certificate-issuer">Jabatan Pembangunan Kemahiran, Kementerian Sumber Manusia</p>
+                        </div>
+                        <span class="certificate-date">September 2024</span>
+                    </div>
+                    
+                    <div class="certificate-details">
+                        <div class="skm-details">
+                            <div class="skm-field">
+                                <span class="field-label">Field:</span>
+                                <span class="field-value">Information & Communication Technology</span>
+                            </div>
+                            <div class="skm-field">
+                                <span class="field-label">Program:</span>
+                                <span class="field-value">Application Development</span>
+                            </div>
+                            <div class="skm-field">
+                                <span class="field-label">Competency Level:</span>
+                                <span class="field-value">Advanced</span>
+                            </div>
+                            <div class="skm-field">
+                                <span class="field-label">Accredited Center:</span>
+                                <span class="field-value">Kolej Vokasional Sungai Petani 1, Kedah</span>
+                            </div>
+                        </div>
+                        
+                        <div class="certificate-recognition">
+                            <h5>Recognition:</h5>
+                            <p>This certificate is recognized under the Malaysian Qualifications Framework (MQF) and the National Occupational Skills Standard (NOSS), approved under the National Skills Development Act (Act 652).</p>
+                        </div>
+                        
+                        <!-- PDF Viewer Button for SKM -->
+                        <div class="pdf-viewer-section">
+                            <div class="pdf-info">
+                                <i class="fas fa-file-pdf pdf-icon"></i>
+                                <div class="pdf-details">
+                                    <h5>SKM Level 3 Certificate PDF</h5>
+                                    <p>Official SKM certificate from JKM</p>
+                                </div>
+                            </div>
+                            <div class="pdf-actions">
+                                <button class="btn btn-pdf-view" 
+                                        data-pdf="documents/SKM-Digital.pdf"
+                                        data-title="Sijil Kemahiran Malaysia (SKM) Level 3">
+                                    <i class="fas fa-eye"></i> View PDF
+                                </button>
+                                <a href="documents/SKM-Digital.pdf" 
+                                   class="btn btn-pdf-download" 
+                                   download="SKM_Level3_Asmadeana_Ayuni.pdf">
+                                    <i class="fas fa-download"></i> Download
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="certificate-footer">
+                            <span class="certificate-id">Certificate No: S103492014</span>
+                            <span class="certificate-status">NOSS Code: K05062-TF-010-3:2016-2022</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- SVM Certificate -->
+                <div class="certificate-card">
+                    <div class="certificate-header">
+                        <i class="fas fa-graduation-cap certificate-icon"></i>
+                        <div class="certificate-title">
+                            <h3>Sijil Vokasional Malaysia (SVM)</h3>
+                            <p class="certificate-issuer">Kementerian Pendidikan Malaysia</p>
+                        </div>
+                        <span class="certificate-date">May 2024</span>
+                    </div>
+                    
+                    <div class="certificate-details">
+                        <div class="svm-details">
+                            <div class="svm-field">
+                                <span class="field-label">Field:</span>
+                                <span class="field-value">Information Technology</span>
+                            </div>
+                            <div class="svm-field">
+                                <span class="field-label">Program:</span>
+                                <span class="field-value">Database System Technology and Web Applications</span>
+                            </div>
+                            <div class="svm-field">
+                                <span class="field-label">Institution:</span>
+                                <span class="field-value">Kolej Vokasional Sungai Petani 1</span>
+                            </div>
+                            <div class="svm-field">
+                                <span class="field-label">Duration:</span>
+                                <span class="field-value">March 2022 - May 2024 (4 Semesters)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="achievement-highlights">
+                            <h5>Achievement Highlights:</h5>
+                            <ul>
+                                <li>Graduated with Honors (CGPA: 3.85)</li>
+                                <li>Dean's List for 3 out of 4 semesters</li>
+                                <li>Head of Department Award recipient</li>
+                                <li>Overall Excellent Award recipient</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- PDF Viewer Button for SVM Certificate -->
+                        <div class="pdf-viewer-section">
+                            <div class="pdf-info">
+                                <i class="fas fa-file-pdf pdf-icon"></i>
+                                <div class="pdf-details">
+                                    <h5>SVM Certificate PDF</h5>
+                                    <p>Official SVM certificate from KPM</p>
+                                </div>
+                            </div>
+                            <div class="pdf-actions">
+                                <button class="btn btn-pdf-view" 
+                                        data-pdf="documents/TRANSCRIPT SIJIL VOKASIONAL MALAYSIA (2024).pdf"
+                                        data-title="Sijil Vokasional Malaysia (SVM) Certificate">
+                                    <i class="fas fa-eye"></i> View PDF
+                                </button>
+                                <a href="documents/TRANSCRIPT SIJIL VOKASIONAL MALAYSIA (2024).pdf" 
+                                   class="btn btn-pdf-download" 
+                                   download="SVM_Certificate_Asmadeana_Ayuni.pdf">
+                                    <i class="fas fa-download"></i> Download
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="certificate-footer">
+                            <span class="certificate-id">Student ID: K071LKPD002</span>
+                            <span class="certificate-status">Status: Graduated with Honors</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Information</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p><a href="mailto:asmadeanaayuni@icloud.com">asmadeanaayuni@icloud.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p><a href="tel:+60177004287">017-7004287</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Kota Bharu, Kelantan, Malaysia</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <h3>LinkedIn</h3>
+                            <p><a href="https://www.linkedin.com/in/asmadeana-ayuni-binti-anuar-3335a5399" target="_blank">Asmadeana Ayuni Binti Anuar</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <h3>Education</h3>
+                            <p>Diploma in Computer Technology<br>Kolej Vokasional Sungai Petani 1</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-university"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>Lot 1288, Kpg Wakaf Tok Kassim,<br>Pengkalan Chepa, 16100 Kota Bharu,<br>Kelantan, Malaysia</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Asmadeana Ayuni. All rights reserved.</p>
+            <p>Diploma in Computer Technology | Kolej Vokasional Sungai Petani 1</p>
+            <div class="footer-links">
+                <a href="#home">Home</a> | 
+                <a href="#about">About</a> | 
+                <a href="#projects">Project</a> | 
+                <a href="#gallery">Gallery</a> | 
+                <a href="#skills">Skills</a> | 
+                <a href="#achievements">Achievements</a> | 
+                <a href="#transcripts">Transcripts</a> | 
+                <a href="#certificates">Certificates</a> | 
+                <a href="#contact">Contact</a>
+            </div>
+            <p class="footer-note">This portfolio was built with HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
